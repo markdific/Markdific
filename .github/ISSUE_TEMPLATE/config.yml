@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Licence, payment or account question
+    url: https://markdific.com/contact/
+    about: Contact us privately. Do not post licence or order details here.
+  - name: Markdown help
+    url: https://markdific.com/docs/markdown/
+    about: Markdown documentation with examples.

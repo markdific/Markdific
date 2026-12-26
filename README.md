@@ -6,9 +6,8 @@ Markdific is a [Markdown viewer and editor](https://markdific.com/) for Mac, Win
 
 [Download for Mac](https://licenses.markdific.com/download/mac) · [Download for Windows](https://apps.microsoft.com/detail/9p549vbtg01c) · [Download for Linux](https://markdific.com/markdown-editor-linux/) · [Pricing](https://markdific.com/pricing/) · [Release notes](https://markdific.com/releases/latest/)
 
-| | |
-|---|---|
 | Current version | 1.7.0, released 23 December 2026 |
+|---|---|
 | Mac | macOS 11 or later, Apple silicon and Intel |
 | Windows | Windows 11, or Windows 10 version 1809 or later, x64 |
 | Linux | x64 and arm64: `.deb`, `.rpm` and AppImage |
@@ -90,7 +89,7 @@ PDF export has options for paper size, margins, page numbers and a table of cont
 - Heading numbers that can update when sections move.
 - Links between Markdown files, and reload when a file changes on disk.
 
-All versions are in the [release notes](https://markdific.com/releases/latest/).
+All versions are in the [changelog](CHANGELOG.md).
 
 ## Free and Premium
 
@@ -115,13 +114,14 @@ Markdific works with files on your computer. The contents of the files you open 
 - [Converters](https://markdific.com/tools/): Markdown to Word, PDF, HTML, text and image, and Word or HTML to Markdown
 - [Markdown table generator](https://markdific.com/resources/markdown-table-generator/)
 - [Markdown documentation](https://markdific.com/docs/markdown/) and [cheat sheet](https://markdific.com/resources/markdown-cheat-sheet/)
-- [Markdown templates](https://markdific.com/templates/)
+- [Markdown templates](https://github.com/markdific/markdown-templates): 27 files to copy, with [previews](https://markdific.com/templates/)
+- [Mermaid and LaTeX examples](https://github.com/markdific/mermaid-latex-examples): diagrams and equations to copy
 - [Guides](https://markdific.com/guides/) and [blog](https://markdific.com/blog/)
 - [Markdown compatibility test](https://github.com/markdific/markdown-compatibility-test): a test document for comparing Markdown apps
 
 ## Questions and problems
 
-Write to hi@markdific.com or use the [contact page](https://markdific.com/contact/).
+[Report a bug or suggest a feature](https://github.com/markdific/Markdific/issues/new/choose). Issues are public, so for licence or payment questions write to hi@markdific.com or use the [contact page](https://markdific.com/contact/).
 
 ## About this repository
 

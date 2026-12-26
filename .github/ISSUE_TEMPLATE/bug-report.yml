@@ -1,0 +1,52 @@
+name: Bug report
+description: Something in Markdific does not work as expected
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        This page is public. Do not include licence keys, order numbers, email addresses or private documents. For those, write to hi@markdific.com.
+  - type: textarea
+    id: problem
+    attributes:
+      label: What happened?
+      description: What did you do, what did you expect, and what happened instead?
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to repeat it
+      placeholder: |
+        1. Open a file with ...
+        2. Click ...
+        3. See ...
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Markdific version
+      placeholder: 1.7.0
+    validations:
+      required: true
+  - type: dropdown
+    id: system
+    attributes:
+      label: Operating system
+      options:
+        - macOS
+        - Windows
+        - Linux
+    validations:
+      required: true
+  - type: input
+    id: system-version
+    attributes:
+      label: Operating system version
+      placeholder: For example, macOS 26, Windows 11 or Ubuntu 24.04
+  - type: textarea
+    id: sample
+    attributes:
+      label: Short Markdown sample or screenshot
+      description: Optional. Use made-up text instead of a private document.
